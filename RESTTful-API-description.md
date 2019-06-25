@@ -223,7 +223,19 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+The API we chose for a close example of our own planned API is [Todoist API](https://todoist.com/)
+([API documentation](https://developer.todoist.com/rest/v8/#overview)).
+The Todoist API offers functionalities for a user to structure different projects and tasks in a meaningful way. The API provides a way to give tasks and projects priority flags to order different tasks accordingly for the day.
+The API offers a way to plan tasks and projects ahead to remind the user of different tasks.
+The API accepts get, post and delete requests. The API uses post requests when altering a task.
+
+This API is similar to our Sports tracker API in the way that the sports tracker works basically the same way, but not with projects or tasks. Rather our API can be used to add done sport routines and plan ahead new routines.
+
+The API works on CRUD basis. The API can Create, Read, Update and Delete posts.
+The Todoist API is basically a more advanced to-do list API. Meaning that there are functionalities to add tasks, remove them, modify them (for example the due date or priority) and mark them complete. Just as in a to-do API.
+
+A Windows desktop version of the client can be found [here](https://todoist.com/downloads/windows), a web based version can be used for free at the [Todoist website](https://todoist.com/tour)
 
 
 
