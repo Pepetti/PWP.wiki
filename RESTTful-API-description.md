@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: The sports tracker Web API makes possible to save and keep track of every sport activity desired in one place. With the help of this project, we can provide a simple and much easier way to see the progress made in different kind of sport activities. The API makes it possible for developers to create useful sport tracking applications. This way the user doesn't have to carry a notebook and a pen to make the markings with. Web API itself allows different kind of operations to be done such as adding, deleting or modifying different kind of activities and routines. Registration is required, so user can be authenticated and be shown the correct data. 
 
 ## Main concepts and relations
 ---
