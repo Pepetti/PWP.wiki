@@ -3,5 +3,5 @@
 |**Group Number**|     |                        
 |**Sports tracker web application** |    |                       
 |[Pirkka-Pekka Launonen](https://github.com/Pepetti)|         |                 
-|Oskari Kotajärvi|         |                                             
+|[Oskari Kotajärvi](https://github.com/oskarikotajarvi)|         |                                             
 |Evaluation mode |      |                   
