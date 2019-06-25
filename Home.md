@@ -3,7 +3,5 @@
 |**Group Number**|     |                        
 |**Sports tracker web application** |    |                       
 |Pirkka-Pekka Launonen|         |                 
-|Oskari Kotajärvi|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|Oskari Kotajärvi|         |                                             
 |Evaluation mode |      |                   
