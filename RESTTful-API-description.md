@@ -182,7 +182,13 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+Mobile client and web client.
+ 
+Mobile client is useful when user wants to make changes to different routines when doing a particular exercise. Therefore, user doesn’t need to use the web application or desktop version afterwards rather user can make changes on the go. Mobile client uses the parts of the Web API that allows user to add, remove or modify different routines. HTTP protocol is used to gain access to the Web API.
+. 
+Web client comes handy in situations, where gym companies offer personal trainer services. Their job is to plan gym routines for their clients and follow their progress. User inserts data to the Web API and the same data is visible in the web client used by the personal trainer. Web application uses the same parts of the Web API as the mobile application. Web client also uses HTTP protocol to gain access to the Web API
+
 
 
 
