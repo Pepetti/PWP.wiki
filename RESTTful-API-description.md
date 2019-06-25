@@ -140,6 +140,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
+The API permits user to add, remove and modify different routines. A routine is a sports activity that contains information dependent of the activity type. A jog routine for example might contain information about how long the jog was and what was the time the jog was performed in. A gym routine might be constructed of multiple collections for example squats (the set information, number of reps in each set etc). The routines are organized by date which in it's own is a collection that contains the routines done that day. A day does not exist for the user unless the user has marked done or planned routines for the day.
+User itself consists of basic information such as name (first and last) and e-mail address and the user has its "day" collections.
+
 
 
 
