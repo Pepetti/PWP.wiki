@@ -110,7 +110,7 @@ You can get a maximum of 3 points after completing this section.
 
 ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sports_tracker_model.png)
 
-:pencil2: *Do not forget to include a diagram presenting the relations*<br>
+:pencil2:<br>
 The database will be implemented with MongoDB. So the database will be noSQL, document driven database.
 The basic model as a diagram is below:
 
