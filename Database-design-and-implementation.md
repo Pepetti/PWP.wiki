@@ -115,7 +115,47 @@ You can get a maximum of 3 points after completing this section.
 ||||||| 
 ||||||| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Do not forget to include a diagram presenting the relations*<br>
+The database will be implemented with MongoDB. So the database will be noSQL, document driven database.
+The basic model as a diagram is below:
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/dbDiagram.png)
+
+Here is the diagram opened up as JSON format in javascript file, containing example data:
+```Javascript
+const user = {
+    id: 1, //typeof number
+    firstName: "Oskari", //typeof string
+    lastName: "Kotajärvi", //typeof string
+    email: "oskari.kotajarvi@gmail.com", //typeof string
+    days: [] //Contains 1 or more activities. Can be null if user hasn't done any activities yet
+}
+
+const day = {
+    id: 20190629, //typeof number
+    activities: [] //Contains 1 or more activities
+}
+
+const activity = {
+    id: 1, //typeof number
+    aerobic: false, //typeof boolean
+    dayid: day.id, //typeof number
+    routines: [] //Contains 1 or more routines
+}
+
+const routine = {
+    id: 1, //typeof number
+    sets: [{weight: 20}, {weight: 30}, {weight: 40}], //Array holding weight information of sets
+    reps: 10 //typeof number
+}
+
+/**
+ * User can have 0 to many days.
+ * Day can have 1 to many activites.
+ * Activity can have 1 to many routines
+ * --> User has Days, Day has Activities, Activities have Routines
+ */
+```
 
 ## Database implementation
 ---
