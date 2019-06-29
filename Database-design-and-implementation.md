@@ -106,14 +106,9 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2:
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sports_tracker_model.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*<br>
 The database will be implemented with MongoDB. So the database will be noSQL, document driven database.
