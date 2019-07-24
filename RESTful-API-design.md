@@ -113,15 +113,10 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_resources.png)
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_state_machine.png)
 
 
 
@@ -159,15 +154,7 @@ You can get a maximum of 1 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
-
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_uniform_interfaces.png)
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
