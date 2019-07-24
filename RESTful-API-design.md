@@ -113,7 +113,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_resources.png)
+:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_resources.PNG)
 
 
 :pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_state_machine.png)
@@ -154,7 +154,7 @@ You can get a maximum of 1 points after completing this section.
 
 ___
 
-:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_uniform_interfaces.png)
+:pencil2: ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/sportstracker_uniform_interfaces.PNG)
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
