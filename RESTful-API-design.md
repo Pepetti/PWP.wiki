@@ -279,8 +279,25 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 
+**Addressability**
+
+Every resource containing information and data in this API is addressable. For example, user resource has information about user and user has days collection which has its own information. One individual day has collection of activities and each activity contains information and data about routines. Each resource is therefore addressable via URI.
+
+**Uniform interface**
+
+The API uses URI standard to identify a resource. The manipulation of these resources are also done with the help of URI identifying. For example, if user wants to READ or/and UPDATE user resource, it is possible with the URI identification of resources. The returned data is represented in JSON format. These resource responses are separate from the responses that the client gets. 
+
+Even though this API blueprint is not precisely done with HATEOAS aspect in mind, the returned JSON document contains information about what kind of links the specific resource has to other resources. Therefore the user can see what other resources are available and how to access them.
+
+**Statelessness**
+
+TODO
+
+**Connectedness**
+
+According to the API blueprint, every resource is connected to atleast one other resource. In other words, every resource contains at least one link to other resource. 
 
 
 ## Resources allocation
