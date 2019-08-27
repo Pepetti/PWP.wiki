@@ -293,7 +293,7 @@ Even though this API blueprint is not precisely done with HATEOAS aspect in mind
 
 **Statelessness**
 
-TODO
+Even though our API uses web tokens as a way to authenticate the user, the token itself is not stored in the server. Client side request contain every necessary information that the server side can understand and handle. 
 
 **Connectedness**
 
