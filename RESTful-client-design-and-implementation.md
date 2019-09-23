@@ -52,6 +52,8 @@ You can get a maximum of 15.5 points after completing this section. More detaile
 <bloquote>
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>
 
+Our application used in this project is a web client, which provides a way to keep track of different kind of gym routines done in a certain day. User could use this client to keep a track of own gym routines and see the development in different routines. Application uses RESTful API to get access to user, dates, activities and routines. 
+
 
 </bloquote>
 
