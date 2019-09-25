@@ -156,7 +156,19 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/front_page.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/login_screen.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/register_screen.PNG)
+ 
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/after_login_screen.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/profile_view.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/activity_view.PNG)
 
 ### Screen workflow
 
