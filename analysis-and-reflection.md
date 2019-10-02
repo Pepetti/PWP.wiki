@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: At least the other project member (Pirkka-Pekka) learned a lot about REST API principles and what different ways there are to implement that kind of API. While excercises were done with REST aspect in mind, the project used CRUD approach. Also different kind of tools and environments were used between excercises and project work. This course gave a lot of information related to the REST API implementation.   
 
 
 
@@ -192,7 +192,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The summer web course execution gave a lot of freedom how to proceed with excercises and the course work. There was also a great amount of learning material available. Maybe some parts of the Lovelace itself could be improved.
 
 # Project management
 ---
