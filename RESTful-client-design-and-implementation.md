@@ -205,7 +205,19 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/front_page_workflow.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/login_screen_workflow.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/register_screen_workflow.PNG)
+ 
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/after_login_screen_workflow.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/profile_view_worklfow.PNG)
+
+![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/activity_view_workflow.PNG)
 
 ## Client implementation
 
