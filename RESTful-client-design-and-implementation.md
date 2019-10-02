@@ -217,8 +217,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/profile_view_worklfow.png)
 
-![alt-text](https://github.com/Pepetti/PWP/blob/master/diagrams_and_stuff/activity_view_workflow.png)
-
 ## Client implementation
 
 ---
