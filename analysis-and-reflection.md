@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: In the future, API calls could provide much more information related to navigation (in other words, link-relations). Even thought profile modification were planned, we didn't implement it in this course work. This is one future improvement which could be done. This kind of sport application would also work better with mobile usage aspect in mind, but we didn't have time and resources to actually implement the project that way. The mobile version was considered in the beginning of the course, but we decided that web client is more doable concerning this course. 
+:pencil2: In the future, API calls could provide much more information related to navigation (in other words, link-relations). Also, the course work can't show multiple days in the front page. Even thought profile modification were planned, we didn't implement it in this course work. This is one future improvement which could be done. This kind of sport application would also work better with mobile usage aspect in mind, but we didn't have time and resources to actually implement the project that way. The mobile version was considered in the beginning of the course, but we decided that web client is more doable concerning this course. 
 
 
 
